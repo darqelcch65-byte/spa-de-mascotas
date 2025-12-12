@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Spa de Mascotas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🐶 SpaMascotas</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="cambiarSeccion('inicio')">Inicio</a></li>
+            <li><a href="#" onclick="cambiarSeccion('servicios')">Servicios</a></li>
+            <li><a href="#" onclick="cambiarSeccion('estilistas')">Estilistas</a></li>
+            <li><a href="#" onclick="cambiarSeccion('tienda')">Tienda</a></li>
+            <li><a href="#" onclick="cambiarSeccion('agenda')">Agendar</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="seccion activa">
+        <div class="contenido-inicio">
+            <h1>Bienvenido al Spa de mascotas Lorens</h1>
+            <p>Baño y cepillado<br>El mejor cuidado para tus mascotas.</p>
+            <img src="imagenes/imagen_descarga.jpg" alt="Imagen Principal" class="img-principal">
+            <br>
+            <button onclick="cambiarSeccion('agenda')" class="btn-primary">Reserve su Cita</button>
+        </div>
+    </section>
+
+    <section id="servicios" class="seccion oculta">
+        <h2>Servicios de Grooming</h2>
+        <div class="contenedor-tarjetas">
+            <div class="tarjeta">
+                <img src="imagenes/descarga (1).jpg" alt="Baño">
+                <h3>Baño Básico</h3>
+                <p style="text-align: left; font-weight: bold; margin-bottom: 5px;">Incluye:</p>
+                <ul style="text-align: left; font-size: 0.9em; margin-bottom: 10px;">
+                    <li>Shampoo hipoalergénico</li>
+                    <li>Secado y cepillado</li>
+                    <li>Corte de uñas</li>
+                    <li>Limpieza de oídos</li>
+                </ul>
+                <p>Duración: 30 min</p>
+                <p>Precio: Bs.15.00</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar</button>
+            </div>
+            <div class="tarjeta">
+                <img src="imagenes/descarga (2).jpg" alt="Corte">
+                <h3>Corte de Pelo</h3>
+                <p style="text-align: left; font-weight: bold; margin-bottom: 5px;">Incluye:</p>
+                <ul style="text-align: left; font-size: 0.9em; margin-bottom: 10px;">
+                    <li>Todo lo del Baño Básico</li>
+                    <li>Corte de raza o a tijera</li>
+                    <li>Perfilado de cara y patas</li>
+                    <li>Perfume duradero</li>
+                </ul>
+                <p>Duración: 60 min</p>
+                <p>Precio: Bs.25.00</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar</button>
+            </div>
+            <div class="tarjeta">
+                <img src="imagenes/descarga (3).jpg" alt="Spa">
+                <h3>Spa Completo</h3>
+                <p style="text-align: left; font-weight: bold; margin-bottom: 5px;">Incluye:</p>
+                <ul style="text-align: left; font-size: 0.9em; margin-bottom: 10px;">
+                    <li>Servicio de Corte Completo</li>
+                    <li>Masaje relajante</li>
+                    <li>Hidratación de almohadillas</li>
+                    <li>Limpieza dental básica</li>
+                </ul>
+                <p>Duración: 90 min</p>
+                <p>Precio: Bs.40.00</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="estilistas" class="seccion oculta">
+        <h2>Nuestro Equipo de Estilistas</h2>
+        <div class="contenedor-tarjetas">
+            <div class="tarjeta">
+                <img src="imagenes/ana.jpg" alt="Ana">
+                <h3>Ana García</h3>
+                <p><strong>Especialista en gatos</strong></p>
+                <p>Experiencia: 5 años</p>
+                <p style="font-size: 0.9em; color: #666;">"Amante de los felinos, Ana tiene un don especial para calmar a los gatos más nerviosos. Su técnica de cepillado suave asegura una experiencia libre de estrés."</p>
+                <p style="font-size: 0.8em; font-style: italic;">Certificada en Psicología Felina</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar Cita con Ana</button>
+            </div>
+            <div class="tarjeta">
+                <img src="imagenes/carlos.jpg" alt="Carlos">
+                <h3>Carlos Mendoza</h3>
+                <p><strong>Experto en cortes de raza</strong></p>
+                <p>Experiencia: 8 años</p>
+                <p style="font-size: 0.9em; color: #666;">"Con una tijera en mano, Carlos es un artista. Se especializa en cortes específicos de raza (Schnauzer, Poodle, Bichón) y estilos de exhibición."</p>
+                <p style="font-size: 0.8em; font-style: italic;">Ganador del Concurso Nacional de Grooming 2023</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar Cita con Carlos</button>
+            </div>
+            <div class="tarjeta">
+                <img src="imagenes/maria.jpg" alt="Maria">
+                <h3>María López</h3>
+                <p><strong>Baños terapéuticos y masajes</strong></p>
+                <p>Experiencia: 4 años</p>
+                <p style="font-size: 0.9em; color: #666;">"La favorita de los perritos mayores. María se enfoca en baños relajantes, masajes terapéuticos y tratamientos para pieles sensibles."</p>
+                <p style="font-size: 0.8em; font-style: italic;">Especialista en Dermatología Canina Básica</p>
+                <button class="btn-primary" onclick="cambiarSeccion('agenda')">Reservar Cita con María</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="tienda" class="seccion oculta">
+        <h2>Productos Disponibles</h2>
+        <div id="lista-productos" class="contenedor-tarjetas"></div>
+
+        <div id="carrito-compras" class="carrito-box">
+            <h3>Tu Carrito de Compras (<span class="contador-carrito">0</span>)</h3>
+            <ul id="items-carrito"></ul>
+            <p><strong>Total a Pagar: $<span id="total-pagar">0</span></strong></p>
+            
+            <button onclick="enviarPedido()" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <section id="agenda" class="seccion oculta">
+        <h2>Registro de Citas</h2>
+        <div class="formulario-box">
+            <form id="form-cita">
+                <label>Nombre del Dueño:</label>
+                <input type="text" id="cliente" required placeholder="Tu nombre">
+
+                <label>Nombre de la Mascota:</label>
+                <input type="text" id="mascota" required placeholder="Nombre de mascota">
+
+                <label>Tipo de Servicio:</label>
+                <select id="servicio">
+                    <option value="Baño">Baño Básico</option>
+                    <option value="Corte">Corte de Pelo</option>
+                    <option value="Completo">Spa Completo</option>
+                </select>
+
+                <label>Elige tu Estilista:</label>
+                <select id="estilista">
+                    <option value="Cualquiera">Cualquiera disponible</option>
+                    <option value="Ana">Ana (Especialista en gatos)</option>
+                    <option value="Carlos">Carlos (Cortes de raza)</option>
+                    <option value="Maria">María (Baños terapéuticos)</option>
+                </select>
+
+                <label>Fecha de la Cita:</label>
+                <input type="date" id="fecha" required>
+
+                <button type="submit" class="btn-primary">Confirmar Cita</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
